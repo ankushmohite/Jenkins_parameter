@@ -120,7 +120,7 @@ Finally, we configure the Jenkins pipeline to run SonarQube analysis and check t
 
 ## What is Argo CD?
 Argo CD is a GitOps tool used to deploy and manage applications in Kubernetes.
-Argo CD monitors the Git repository and automatically synchronizes Kubernetes service when changes are detected.
+Argo CD continuously monitors Git repository to see, if any changes have been made. if any changes happens. then Argo CD automatically synchronizes Kubernetes service.
 
 ## How do you integrate Argo CD with Kubernetes?
 We install Argo CD in the Kubernetes cluster then connect it to the Git repository then configure a repository path and target namespace.
