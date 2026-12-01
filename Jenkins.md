@@ -158,4 +158,4 @@ In that situation, we checked the required configurations and application logs. 
 
 Then, We created a bug-fix branch from the main release branch, and the developer will fixed the bug.
 
-If the bug is clear. then we tested the application in development environment. Then, we raised a pull request from development to staging. Once testing was completed successfully in staging, we raised pull request from staging to production.
+If the bug is clear and application is working. Then, we raised a pull request from development to staging. Once testing was completed successfully in staging, we raised pull request from staging to production.
